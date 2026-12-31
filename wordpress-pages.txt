@@ -1,0 +1,18 @@
+HOME
+Title: Is Bangladesh on track for 2051?
+Text: Progress is measured here against a target for every year. What is improving and what is falling behind are shown in plain language.
+Button: Open the live scorecard -> https://husmenace.github.io/bangladeshmeter/
+Links: /#economy /#industry /#banks /#energy /#ports /#skills /#living /#env /#area /#compare /#equity /#incident (add after the address above)
+
+METHOD
+Targets are set for every year from 2027 to 2051. They are planning assumptions, not government targets. Some figures rely on government data and are labelled. User reports are not verified and never change a score. No result can be changed by payment. This is not a government website.
+
+PRIVACY
+No account is needed to read. WordPress.com may record visit data and use cookies. The scorecard is hosted on GitHub Pages; its Bangla version uses Google Translate, which sends page text to Google. Emailed information is used only to reply. Linked news sites have their own policies.
+
+CONTACT AND CORRECTIONS
+Corrections, suggestions and removal requests: hus.mahadi91@gmail.com
+Sensitive personal information should not be sent. In an emergency, call 999.
+
+FOOTER
+Created by Hussain Mahadi (hus.)
